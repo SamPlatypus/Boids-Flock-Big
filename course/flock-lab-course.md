@@ -1,6 +1,6 @@
 # Flock Lab: Beginner Course for the Boids Flocking App
 
-Course copy for the Boids app in this repository ("Boids: Flocking Ecosystem"). Every piece is named by one pattern: WELCOME, M1-L1 to M5-L3, M1-FA to M5-FA, and M1-QUIZ to M5-QUIZ. Each transcript sits in its own copy-paste box and is made of numbered blocks of exactly three sentences.
+Course copy for the Boids app in this repository ("Boids: Flocking Ecosystem"). Every piece is named by one pattern: WELCOME, M1-L1 to M5-L3, M1-FA to M5-FA, M1-QUIZ to M5-QUIZ, and CLOSING. The closing video adds an image prompt under each block. Each transcript sits in its own copy-paste box and is made of numbered blocks of exactly three sentences.
 
 ---
 
@@ -56,6 +56,7 @@ Best of all, Boids is yours to keep. In the very first module you'll install it 
 | 3. Hands-On: Touch, Scenes & Style | M3-L1 Tap, hold & repel · M3-L2 Scenes, pause & time · M3-L3 Palettes, trails & colours | M3-QUIZ | M3-FA Shepherd challenge & signature scene |
 | 4. Predators & Panic | M4-L1 How a predator hunts · M4-L2 Panic waves · M4-L3 Debug overlay & stats | M4-QUIZ | M4-FA Predator detective |
 | 5. The Living Ecosystem | M5-L1 Food, energy & life cycle · M5-L2 Reading the population chart · M5-L3 Evolution & your forever lab | M5-QUIZ | M5-FA Ten-minute ecosystem diary |
+| Closing | CLOSING: Congratulations, Flock Lab graduate (points to the bonus lecture that follows) | | |
 
 ---
 
@@ -1008,3 +1009,53 @@ A species row reads "gen 18 · speed ×1.06 · sight ×0.97". What does "speed �
   *Explanation:* Incorrect. The slider is a global setting; the gene is a multiplier that each creature inherits.
 - D) There are 106 creatures of that species.
   *Explanation:* Incorrect. The population count is shown separately in the same row.
+
+---
+
+# CLOSING
+
+## CLOSING
+
+**Title:** Congratulations, Flock Lab Graduate: Look How Far You've Come
+
+**Description:** Celebrate finishing Flock Lab, look back at everything you can now do with Boids, and get ready for wherever your curiosity goes next.
+
+```text
+Closing Video: Congratulations, Flock Lab Graduate: Look How Far You've Come
+
+1. You made it to the end of Flock Lab, so let me start with a huge congratulations, because you've finished something real. You didn't just watch it, you worked through it: you installed an app, ran experiments, played games, kept a field diary and took on five quizzes. That takes curiosity and patience, and you brought both.
+Image prompt: A bioluminescent digital ocean in deep midnight blue, where hundreds of tiny glowing cyan arrowhead-shaped fish swirl upward into a joyful burst like underwater fireworks, with soft violet and lime-green accents, cinematic lighting, no text.
+
+2. Think back to your very first minute with Boids, when the screen was just a swirl of pretty shapes. Today you can tell a Dartfish from a Manta from a Forager, read the status pill at a glance, and explain why a creature that swims off one edge glides back in on the other. You've gone from watching the ocean to understanding it.
+Image prompt: A split-screen image of the same glowing ocean scene: on the left, a soft-focus blur of colourful dots; on the right, sharp detail showing slim cyan arrowhead fish, wide violet manta rays with whip tails and lime-green kite-shaped fish with forked tails, deep blue background, no text.
+
+3. You know the three rules behind every flock: separation, alignment and cohesion. You can move those sliders and predict what will happen before it does, whether that's a scattered crowd, a long stream or a tight, shimmering school. You also know how speed, turning force and perception give each species its own personality.
+Image prompt: Three side-by-side panels on a midnight-blue background showing glowing cyan fish: evenly spread individuals in the first, a long flowing stream all heading one way in the second, and a tight, round, shimmering school in the third, minimalist and elegant, no text.
+
+4. You've put your fingers in the water, too. You can scatter a school with a tap, lead it like a shepherd with a beacon, and push a hungry predator away with two fingers. And you've used scenes, pause, respawn and time scale to run fair experiments, changing just one thing at a time like a real scientist.
+Image prompt: A close-up of a hand touching a phone screen, where a ring-shaped shockwave ripples outward through a glowing school of cyan fish while a second group circles a soft orb of light, dark background with bioluminescent colours, shallow depth of field, no text.
+
+5. You've studied the hunt from both sides. You can follow a predator from patrol to pursue to strike to rest, explain why a lone creature is in the most danger, and spot a panic wave racing through a flock faster than any hunter can swim. With the debug overlay, you learned to see the hidden rings, bars and target lines behind every decision.
+Image prompt: A sleek, glowing crimson shark-like silhouette gliding through a dark digital ocean, surrounded by faint red, yellow and white rings, as a startled school of cyan fish bursts outward in a flash of light, dramatic and cinematic, no text.
+
+6. You've watched a whole ecosystem live and breathe. You can explain how food, energy and carrying capacity shape a population, read the boom-and-bust chase between predators and prey on the chart, and spot genes for speed and sight drifting over generations. That's real ecology and evolution, running right there in your pocket.
+Image prompt: Smooth glowing chart lines floating above a bioluminescent ocean, colourful lines rising and falling in waves with a dashed red line following slightly behind, tiny pink food particles drifting below, elegant and calm, no numbers, no text.
+
+7. Just as important, you've learned to see the real world differently. The next time starlings swirl across the sky, fish flash in an aquarium, or a crowd flows out of a stadium, you'll notice the simple rules hiding inside the big pattern. That way of seeing belongs to you now, and it doesn't switch off when you close the app.
+Image prompt: A real dusk sky over quiet countryside filled with a swirling murmuration of starlings, with faint glowing cyan lines gently tracing the flow of the flock, peaceful and awe-inspiring, photographic style, no text.
+
+8. Here's something worth remembering: Boids is yours to keep. It lives on your device and runs with no internet, no account and no updates, so the version you have today will work the same way years from now. Your recipe cards, your signature scene and your favourite palette will always be waiting for you.
+Image prompt: A smartphone lying on a wooden desk next to an open notebook filled with hand-drawn fish sketches and wavy charts, its screen glowing with a calm ocean of colourful fish, warm cosy lamp light, no readable text.
+
+9. Your enrolment also comes with lifetime access, so you can return to any lesson, quiz or field activity whenever you like. Rewatch the predator lessons before a school project, redo the ecosystem diary with a friend, or play the welcome video again to remember where you started. This course will be right here whenever you need it.
+Image prompt: A cosy study nook at night with a laptop showing a glowing ocean of fish, a mug of tea and an open notebook beside it, soft warm lamp light, inviting and calm, no text.
+
+10. So what comes next is up to you. You could turn one of your experiments into a science project, teach the Human Flock game to your family, design a palette for every season, or one day write a little code and build a boid of your own. Wherever your curiosity takes you, remember that big, beautiful patterns grow from small, simple steps, and learning works exactly the same way.
+Image prompt: A person seen from behind standing on a hilltop at sunrise, watching a glowing digital flock of fish-like shapes rise into the sky and turn into real birds, hopeful and inspiring, soft golden light, no text.
+
+11. Thank you for spending this time with me, and thank you for being such a curious, patient scientist. It's been a real joy to share this pocket ocean with you, and I hope you keep exploring it for years. If you'd like to keep learning together, there's one short bonus lecture waiting for you right after this video.
+Image prompt: A school of glowing cyan, violet and lime-green fish gently forming a heart shape in a deep blue ocean, with soft sparkles of light drifting around it, heartfelt and calm, no text.
+
+12. Until next time, keep watching the flock, keep asking what if, and keep swimming. Congratulations once again, Flock Lab graduate. I'm so proud of what you've done.
+Image prompt: A wide, serene view of a bioluminescent ocean where cyan, violet and lime-green fish swim together and a single crimson predator drifts peacefully at rest, slowly fading into soft dark blue, a gentle ending, no text.
+```
